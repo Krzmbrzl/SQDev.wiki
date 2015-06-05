@@ -1,5 +1,5 @@
 For beeing able to use this plugin you need to:  
-*create a new project: rightclick in the package explorer(left side) -> New -> Project... -> General -> Project -> Next -> name it -> Finish  
-*Create a new file: rightclick on your project -> New -> File -> name it (make sure it has the extension ".sqf") -> Finish  
+*create a new project: rightclick in the package explorer(left side) -> New -> Project... -> General -> Project -> Next -> name it -> Finish    
+*Create a new file: rightclick on your project -> New -> File -> name it (make sure it has the extension ".sqf") -> Finish    
 *eclipse wil ask you if you want to add Xtext nature to this file. Accept it  
-*You're ready to go
+*You're ready to go    
