@@ -6,3 +6,5 @@ For beeing able to use this plugin you need to:
 -eclipse wil ask you if you want to add Xtext nature to this file. Accept it  
   
 -You're ready to go    
+  
+The project and the file are stored in eclipse's workspace. To relocate the workspace you have to got to File(upper left corner) -> Switch workspace -> Other...
