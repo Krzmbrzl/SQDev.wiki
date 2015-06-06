@@ -1,7 +1,7 @@
-Welcome to the SQF-EclipsePlugin wiki!  
-  
-For getting started you can see  
-[How to use](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/How-to-use)  
-  
-If you want to contribute to the development of this plugin see  
-[Contribute](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Contribute)
+Welcome to the SQF-EclipsePlugin wiki! <br>
+<br>
+First things first: An instruction on the installation of the plugin can be found [here](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Installation) <br>
+<br>
+An explaination of how to actually use it is written [here](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/How-to-use) <br>
+<br>
+If you want to contribute to the development of this plugin see [this page](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Contribute)<br>
