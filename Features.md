@@ -1,12 +1,12 @@
 # Implemented Features:  
 * **live parser**: The parser detects syntactic errors during code writing and mark them at the corresponding points in the code with an error message complaining about what's wrong  
-![liveParser](images/liveParser.png) <br> <br>
+![liveParser](images/Features/liveParser.png) <br> <br>
 * **Error view**: A little window informing you about any errors in your code
-![errorView](images/errorView.png) <br> <br>
+![errorView](images/Features/errorView.png) <br> <br>
 * **syntax highlighting**: Special keywords are highlighted  
-![syntaxHighlighting](images/syntaxHighlighting) <br> <br>
+![syntaxHighlighting](images/Features/syntaxHighlighting.png) <br> <br>
 * **Content Assist**: A window presenting input alternatives which can fit the context  
-![contentAssist](images/contentAssist.png) <br> <br>
+![contentAssist](images/Features/contentAssist.png) <br> <br>
 * **automatic bracket complemention**: If you type an opening bracket the editor will automatically add the corresponding closing bracket  
   
 # Planned Features:  
