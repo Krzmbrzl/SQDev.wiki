@@ -6,6 +6,8 @@
 # Planned Features:  
 * **scoping**: A validation if declarations are available in the current scope  
 * **multi file support**: The parser can refer to declarations done in a different but invoked script file  
+* **Quickfixes**: A functionality that can propose automatically corrections for your mistakes  
+* **Format**: This will format your source code to a standard format for increased readability if you wish so  
   
   
 If you miss a feature you can create an [issue](https://github.com/Krzmbrzl/SQF-EclipsePlugin/issues) with the label "enhancement" and propose that particular feature. I will see what I can do.
