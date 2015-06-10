@@ -1,5 +1,6 @@
 # Implemented Features:  
-* **live parser**: The parser detects syntactic errors during code writing and mark them at the corresponding points in the code with an error message complaining about what's wrong.  
+* **live parser**: The parser detects syntactic errors during code writing and mark them at the corresponding points in the code with an error message complaining about what's wrong  
+* **Error view**: A little window informing you about any errors in your code
 * **syntax highlighting**: Special keywords are highlighted  
 * **auto-proposal**: A window presenting input alternatives which can fit in the context  
   
