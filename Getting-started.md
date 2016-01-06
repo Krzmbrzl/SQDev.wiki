@@ -8,7 +8,7 @@ Now that we have a new project it's time to create the actual sqf-file. For that
 * Rightclick on the project and select ````New -> Other````
 * ````SQDev -> New SQF file````  
 <br>
-![Create new sqf file](https://github.com/Krzmbrzl/SQDev/wiki/images/GettingStarted/NewSqfFile.gif)
+![Create new sqf file](https://github.com/Krzmbrzl/SQDev/wiki/images/GettingStarted/SQDev_NewSqfFile.gif)
 <br>
 * Name it (you don't have to add the extension .sqf manually)  
 
