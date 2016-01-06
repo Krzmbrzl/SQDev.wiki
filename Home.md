@@ -1,9 +1,5 @@
-Welcome to the SQDev wiki! <br>
+# Welcome to the SQDev wiki! <br>
+**SQDev** is a plugin for [eclipse](https://en.wikipedia.org/wiki/Eclipse_%28software%29) that provides support for the development of ArmA-Scripts. Therefore it adds a new editor for the editing of SQF which is the core feature of SQDev.<br>
+Apart from the editor SQDev provides so called wizards that will facilitate many tasks in the process of developing scripts for ArmA.<br>
 <br>
-First things first: An instruction on the installation of the plugin can be found [here](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Installation) <br>
-<br>
-An explaination of how to actually use it is written [here](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/How-to-use) <br>
-<br>
-A list of features can be found [here](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Features) <br>
-<br>
-If you want to contribute to the development of this plugin see [this page](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Contribute)<br>
+As the project is quite ambitious it will still take some time until the features I have in mind are implemented. However you can read about my plans with this plugin here in the wiki.
