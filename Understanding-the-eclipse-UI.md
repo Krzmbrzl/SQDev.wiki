@@ -6,7 +6,7 @@ Before looking at the actual structure of the UI we should clarify a few common 
 
 Let's now have a look at the general structure of the UI:<br>
 <br>
-![Overview of the eclipse UI](https://github.com/Krzmbrzl/SQDev/wiki//images/UnderstandingTheEclipseUI/SQDev_EclipseUIOverview.png)
+![Overview of the eclipse UI](https://github.com/Krzmbrzl/SQDev/wiki/images/UnderstandingTheEclipseUI/SQDev_EclipseUIOverview.png)
 * The yellow border shows the **menu** that is quite self-explanatory and the **toolbar** is located underneath. The toolbar can be seen as a sort of quick access to the menu. Right now none of them are really important for _SQDev_-users because currently _SQDev_ does not include it's own menus.
 * The grey border in the upper right corner shows the **perspective**-tab. A perspective is a pre-defined set of views that are shown. As well as the menu the perspective-tab is not yet of interest for you because SQDev does not yet provide it's own view.  
 * The red border refers to the **package explorer** as you can already read in the respective tab. The package explorer is where you will manage your files/scripts and even more important your projects. The package explorer feels a bit like the default explorer of an operating system: It has a folder structure that can be opened and closed (expanded and collapsed to be more precise). Furthermore it provides a rightclick context menu to do a variety of things. Most often you will use it for creating new files and projects (or for the deletion of the same).  
