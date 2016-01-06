@@ -13,6 +13,7 @@ Let's have a look at the general structure of the UI now:<br>
 * The green border in the middle shows where the **editor** is located. This will be the part you will you most of the time because it actually is used for the code-creation (what a surprise isn't it?)
 * To the right of the editor you can see the purple border of the **outline**. The outline normally provides some sort of overview of your code. For you as an _SQDev_-user it is of no importance because _SQDev_ will presumably not include a outline because SQF does not have the necessary structure. Therefore you can close the outline view if you wish to.
 * Finally there is the black bordered **view collection** which is basically just a panel with different views in it accessible through tabs. Right now this collection has no important views for you in it.  
+
 <br>
 If you close any of these views by accident you can **restore** them via the menu:<br>
 ````Window -> Show View..````<br>
