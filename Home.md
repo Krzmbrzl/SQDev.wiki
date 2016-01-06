@@ -1,4 +1,4 @@
-Welcome to the SQF-EclipsePlugin wiki! <br>
+Welcome to the SQDev wiki! <br>
 <br>
 First things first: An instruction on the installation of the plugin can be found [here](https://github.com/Krzmbrzl/SQF-EclipsePlugin/wiki/Installation) <br>
 <br>
