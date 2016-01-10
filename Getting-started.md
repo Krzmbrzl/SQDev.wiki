@@ -1,7 +1,7 @@
 # Getting started
 The first step is to create a new project as demonstrated by the following screenshot:<br>
 <br>
-![Create a project](https://github.com/Krzmbrzl/SQDev/wiki/images/GettingStarted/createProject.gif)
+![Create a project](https://github.com/Krzmbrzl/SQDev/wiki/images/GettingStarted/SQDev_NewProjectComplete.gif)
 Name the project however you want to.<br>
 <br>
 Now that we have a new project it's time to create the actual sqf-file. For that purpose we will use one of _SQDev_'s wizards:<br>
