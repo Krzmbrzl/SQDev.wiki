@@ -4,8 +4,9 @@ The first step is to create a new project as demonstrated by the following scree
 ![Create a project](https://github.com/Krzmbrzl/SQDev/wiki/images/GettingStarted/SQDev_NewProjectComplete.gif)
 Give the project a proper name. (If you want to get to know more about the wizard see [here](https://github.com/Krzmbrzl/SQDev/wiki/Wizards))<br>
 <br>
-Now that we have a new project it's time to create the actual sqf-file. For that purpose we will use one of _SQDev_'s wizards:<br>
-* Rightclick on the project and select ````New -> Other````
+The project already ships with an init.sqf, that should get opened in the editor for you, and a subfolder named "scripts" which is meant to hold any other scripts within your project to keep the project well structured.<br>
+If you want to create another script you can use the respective [wizard](https://github.com/Krzmbrzl/SQDev/wiki/Wizards) for that:
+* Rightclick on the project (or the respective subfolder) and select ````New -> Other````
 * ````SQDev -> New SQF file````  
 <br>
 ![Create new sqf file](https://github.com/Krzmbrzl/SQDev/wiki/images/GettingStarted/SQDev_NewSqfFile.gif)
