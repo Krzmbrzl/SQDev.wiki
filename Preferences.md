@@ -1,0 +1,1 @@
+The preferences of this plugin can be accessed via **Window->Preferences** and then under **SQDev**
