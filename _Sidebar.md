@@ -3,6 +3,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Editor](https://github.com/Krzmbrzl/SQDev/wiki/Editor)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Wizards](https://github.com/Krzmbrzl/SQDev/wiki/Wizards)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Future plans](https://github.com/Krzmbrzl/SQDev/wiki/Future-plans)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Preferences](https://github.com/Krzmbrzl/SQDev/wiki/Preferences)
 <br>
 [Installation](https://github.com/Krzmbrzl/SQDev/wiki/Installation)<br>
 [Getting started](https://github.com/Krzmbrzl/SQDev/wiki/Getting-started)<br>
