@@ -19,3 +19,4 @@ This is the part where you can inform yourself about my goals for the _SQDev_-pl
 - [x] **Preferences**: Allowing the user to customize the plugin
 - [ ] **Formatter**: A mechanism that puts the code into a proper pre-defined format (indenting and newLine-management) to increase the readability of (your) code.
 - [ ] **Description.ext Editor**: An editor for editing the description.ext
+- [ ] **Logger:** A logger that will get notified when something went wrong so that potential errors/bugs can be isolated and solved
