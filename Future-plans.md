@@ -18,3 +18,4 @@ This is the part where you can inform yourself about my goals for the _SQDev_-pl
 - [ ] **SQDev perspective**: An eclipse perspective designated for _SQDev_ that will remove all the fancy stuff that eclipse ships with from the main UI so that all buttons and dropdown menu entries you will see actually are for the use with _SQDev_. No more unnecessary confusion!
 - [x] **Preferences**: Allowing the user to customize the plugin
 - [ ] **Formatter**: A mechanism that puts the code into a proper pre-defined format (indenting and newLine-management) to increase the readability of (your) code.
+- [ ] **Description.ext Editor**: An editor for editing the description.ext
