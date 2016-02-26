@@ -8,7 +8,7 @@ This is the part where you can inform yourself about my goals for the _SQDev_-pl
 - [ ] **Improve Undo-functionality**: Right now the undo/redo is available but only in a pre-defined form that is not yet feeling properly to me.
 - [ ] **OOS-support**: This will include all the features provided for SQF (editor, wizards, parser, etc) and some additional stuff like auto code compliling on saving.
 - [ ] **Editor actions**: I use this word as a collection of actions I want to be accessible from within the editor such as the possibility to surround a selected part with a loop, an if or something similar.
-- [ ] **Code templates**: I want to add a few choosable code templates that cover some common tasks of a programmer o that you don't have to waste your time coding stuff that is not really the core of your intention.
+- [ ] **Code templates**: I want to add a few choosable code templates that cover some common tasks of a programmer so that you don't have to waste your time coding stuff that is not really the core of your intention.
 - [ ] **Enhanced project linking**: Basically that means linking the generated SQDevProjects with ArmA as actual missions so that you don't have to copy any files manually and that you are able to create the complete scripting of the mission from within eclipse without having to use your system's fileExplorer to create or manipulate your scripts.
 - [ ] **Import/Export wizard**: A wizard for the export and import of ArmA missions from/as a SQDevProject
 - [ ] **Debugger**: A debugger that lets you execute your code step by step and that lets you see and manipulate the content of your variables during runtime. No more endless print-statements to find out where the problem in your code is!
