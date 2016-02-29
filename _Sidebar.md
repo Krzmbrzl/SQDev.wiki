@@ -8,3 +8,4 @@
 [Installation](https://github.com/Krzmbrzl/SQDev/wiki/Installation)<br>
 [Getting started](https://github.com/Krzmbrzl/SQDev/wiki/Getting-started)<br>
 [Understanding the eclipse UI](https://github.com/Krzmbrzl/SQDev/wiki/Understanding-the-eclipse-UI)<br>
+[SQDevFile](https://github.com/Krzmbrzl/SQDev/wiki/SQDevFile)
