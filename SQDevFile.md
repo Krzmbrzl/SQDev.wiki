@@ -14,6 +14,7 @@ The syntax is the following:<br>
  * Every attribute has to be closed with a semicolon on the same line
  * An annotation has to start with "<code>@</code>"
  * The argument for the annotation has to be encapsulated in quotation marks
+ * only single line comments are allowed
 
 As you can see there are **attributes** and **annotations**. So what is the difference?<br>
 
@@ -41,6 +42,7 @@ exportDirectory = C:\Users\Raven\Documents\Arma 3 - Other Profiles\Raven\mission
 autoExport = true;
 terrain = Altis;
 
+// I am a single line comment
 @ignore "link.sqdev"
 @ignore ".project"
 @preserve "myFileToPreserve.txt"
