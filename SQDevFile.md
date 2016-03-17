@@ -35,7 +35,7 @@ The general syntax for an annotation is **@\<annotationName\> "\<value\>"\n (\n 
 * **preserve:** This annotation defines a file or a folder in the export destination folder (the ```missions``` folder in your ArmA directory) that will not be deleted during the autoClean that is performed before every export. If a folder is specified all of it's content (files + subFolders) will be preserved as well.
 
 <br>
-So that's the theory about it. Let's look at an example:<br>
+So that's about the theory. Let's look at an example:<br>
 ```
 profile = Raven;
 exportDirectory = C:\Users\Raven\Documents\Arma 3 - Other Profiles\Raven\missions;
