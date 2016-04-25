@@ -1,6 +1,6 @@
 # Future plans
 This is the part where you can inform yourself about my goals for the _SQDev_-plugin. For this purpose I have created the following (unordered) list of features I want to add to the plugin in the future:
-- [ ] **live parser**: A mechanism that will detect syntax-errors during the writing of the code so you don't have to start the script just to get one of those annoying error-messages.
+- [ ] **Syntax Check**: A mechanism that will detect syntax-errors during the writing of the code so you don't have to start the script just to get one of those annoying error-messages.
 - [ ] **Quickfixes**: Some of the errors the parser might detect should be easily solvable and therefore a quickfix is created as an automated way of solving these problems for you (only of you wish of course).
 - [ ] **Content Assist**: A little popup that tells you what kind of command you might be about to type in so you can quickly access a list of available commands and chose from it instead of having to worry about if the command was named "diag_log" or "diagLog".
 - [ ] **Intelligent code selection**: That means that when double-clicking next to a bracket the complete area that is encapsulated by this bracket and it's macthing partner is gonna be selected.
