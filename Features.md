@@ -4,3 +4,4 @@ The following list contains a categorized list of implemented features in the cu
 * [Wizards](https://github.com/Krzmbrzl/SQDev/wiki/Wizards)
 * [Preferences](https://github.com/Krzmbrzl/SQDev/wiki/Preferences)
 * [Linking](https://github.com/Krzmbrzl/SQDev/wiki/Linking)
+* **Keyword update:** You can update the set of keywords the editor is using according to the current state of the BIKI via the respective button in the Misc-preference-category
