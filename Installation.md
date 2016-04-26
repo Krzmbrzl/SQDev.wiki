@@ -13,5 +13,6 @@ For the installation of this plugin you need to download the latest version of t
 * Select the ````SQDev```` package and press next until you can finish the installation (you have to agree to the licence during this process)  
 * During the installation eclipse will ask you if you're sure that you want to install this plugin because it isn't signed. Accept it and everything should work just fine  
 * Restart eclipse  
+* With the latest release (0.5.0) you have to manually perform a keyword update the first time you start the plugin (see [here](https://github.com/Krzmbrzl/SQDev/wiki/Features) for how to do it)
 
 Congratulations you have just installed the _SQDev_-plugin
