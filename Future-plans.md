@@ -1,6 +1,6 @@
 # Future plans
 This is the part where you can inform yourself about my goals for the _SQDev_-plugin. For this purpose I have created the following (unordered) list of features I want to add to the plugin in the future:
-- [ ] **Syntax Check**: A mechanism that will detect syntax-errors during the writing of the code so you don't have to start the script just to get one of those annoying error-messages.
+- [x] **Syntax Check**: A mechanism that will detect syntax-errors during the writing of the code so you don't have to start the script just to get one of those annoying error-messages.
 - [ ] **Quickfixes**: Some of the errors the parser might detect should be easily solvable and therefore a quickfix is created as an automated way of solving these problems for you (only of you wish of course).
 - [x] **Content Assist**: A little popup that tells you what kind of command you might be about to type in so you can quickly access a list of available commands and chose from it instead of having to worry about if the command was named "diag_log" or "diagLog".
 - [ ] **Add IDE-support for variables and functions**
@@ -16,7 +16,7 @@ This is the part where you can inform yourself about my goals for the _SQDev_-pl
 - [ ] **GUI-wizard**: Right now the creation of GUIs for ArmA is quite time intensive and if you're new to this it looks quite unmanagable at the first look. Wouldn't it be nice to have a wizard that guides you through the creation of a simple (and even a complex) GUI step by step and takes care about all the additional stuff that has to be created in order for the GUI to work?
 - [ ] **JavaDoc**: JavaDoc is a term from the java development and describes a little hover-asstistance for example for functions/methods that tells you what this method does and what it's parameter are. These information have to be provided by the person that has written the method but once given this is a extremely powerful as it  can save you a lot of research. I will also provide this functionality for all commands so that when you hover over a command it will show you the description from the wiki and the attached comments as well so that you have all the needed information available right in eclipse.
 - [ ] **Procedural introduction in eclipse**: This will be a feature that will provide you a procedural introduction into eclipse when you start it for the time. It will continuously reveal the different partsof eclipse and explain what they are good for and how you can use them.
-- [ ] **SQDev perspective**: An eclipse perspective designated for _SQDev_ that will remove all the fancy stuff that eclipse ships with from the main UI so that all buttons and dropdown menu entries you will see actually are for the use with _SQDev_. No more unnecessary confusion!
+- [x] **SQDev perspective**: An eclipse perspective designated for _SQDev_ that will remove all the fancy stuff that eclipse ships with from the main UI so that all buttons and dropdown menu entries you will see actually are for the use with _SQDev_. No more unnecessary confusion!
 - [x] **Preferences**: Allowing the user to customize the plugin
 - [ ] **Formatter**: A mechanism that puts the code into a proper pre-defined format (indenting and newLine-management) to increase the readability of (your) code.
 - [ ] **Description.ext Editor**: An editor for editing the description.ext
