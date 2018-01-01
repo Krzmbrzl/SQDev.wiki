@@ -28,14 +28,14 @@ Possible values are ```true``` and ```false```.
 * **terrain:** This attributes defines the terrain the mission corresponding to the SQDevProject takes place.<br>
 * **profile:** This attribute specifies the profile this project is associated with. When set during the project creation it will affect the exportDirectory and the initial content of the description.ext. Later changes will not (yet) affect those values.   
 
-###Annotations
+### Annotations
 Annotations are optional and can be used multiple times. Therefore they are used whenever an information is not essential for the worklow of the plugin. Annotations do not have default values.<br>
 The general syntax for an annotation is **@\<annotationName\> "\<value\>"\n** (\n = newLine). Notice that the space and the quotation marks are essential in this syntax.<br>
 * **ignore:** This annotation specifies a file or a folder within the SQDevProject that will be ignored during exporting the project. When a folder is specified all it's contained files and subFolders are ignored as well.<br>
 * **preserve:** This annotation defines a file or a folder in the export destination folder (the ```missions``` folder in your ArmA directory) that will not be deleted during the autoClean that is performed before every export. If a folder is specified all of it's content (files + subFolders) will be preserved as well.
 
-<br>
-So that's about the theory. Let's look at an example:<br>
+
+So that's about the theory. Let's look at an example:
 ```
 profile = Raven;
 exportDirectory = C:\Users\Raven\Documents\Arma 3 - Other Profiles\Raven\missions;
@@ -47,5 +47,4 @@ terrain = Altis;
 @ignore ".project"
 @preserve "myFileToPreserve.txt"
 @preserve "myPreservedFolder"
-
 ```
